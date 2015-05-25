@@ -1,1 +1,3 @@
-Welcome to the android-client wiki!
+# Hawkular Android Client
+
+There are some thoughts and documentation regarding the project.
