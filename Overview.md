@@ -33,7 +33,7 @@ These are actions related to these concepts.
 
 ## Inventory
 
-Tenant is a sort of synonym for host in a meaning of an organization — they serve the purpose of having multiple independent organizations on an one Hawkular instance. Tenants can have resource types and, as such, resources. Resource types have metrics. Also there is a term of an environment.
+Tenant is a sort of synonym for host in a meaning of an organization — they serve the purpose of having multiple independent organizations on an one Hawkular instance. Tenants can have resource types and, as such, resources. Resource types have metrics. Also there is a term of an environment which is basically is a term for determining stage of a system, i. e. testing, integration, production.
 
 Tenants are providers of information from various hosts. Resources are groups of metrics. And metrics can be any sort of characteristics — information values of various types.
 
