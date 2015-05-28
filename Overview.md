@@ -14,9 +14,25 @@ Alerts are self-explanatory — they are just produced events for cases when tri
 
 ## Inventory
 
-Tenant is a sort of synonym for host in a meaning of an organization — they serve the purpose of having multiple independent organizations on an one Hawkular instance. Tenants can have resource types and, as such, resources. Resource types have metrics. Also there is a term of an environment which is basically is a term for determining stage of a system, i. e. testing, integration, production.
+Term | Description | Characteristics | Example
+---- | ----------- | --------------- | -------
+Tenant | Some sort of “an area” or “a host” | UUID | `f9a7a378-16e4-4e0e-9bb0-1791d94e1508`
+Environment | State of a tenant | Name | `test`, `integration`, `production`
+Resource type | Template of a characteristic | Name | `URL`
+Resource | Instance of a characteristic | Value | `http://hawkular.org` for `URL`
+Metric type | Template of a parameter | Name, unit, type | `status.code.type` with `none` unit, `status.duration.type` with `millisecond` unit — both are of `numeric` type
+Metric | Instance of a parameter | UUID | `45f53587-bacc-4630-bb4b-3ad9d40d5e84`
+Metric data | Value of a parameter instance | Value, time | `500` status code and `1432807339113` milliseconds as its time stamp for `status.code.type` and `status.dyration.type` respectively
 
-Tenants are providers of information from various hosts. Resources are groups of metrics. And metrics can be any sort of characteristics — information values of various types.
+Combining examples from the table above we can compose a full picture.
+
+* We have a Hawkular instance with a tenant `f9a7a378-16e4-4e0e-9bb0-1791d94e1508`. Its purpose is to separate information from other tenants if we need it. For example, we have multiple departments of a company and want to separate their data using a single Hawkular instance.
+* The tenant is in a `test` environment. We can switch it later to `production` or just store information there for development purposes clearly indicating that we are testing things.
+* The tenant has a resource type `URL` as a sort of a characteristic. Probably we want to use it to describe a server.
+* The environment we are working in has a resource of a resource type `URL` with a value of `http://hawkular.org`. Clearly we are stating that we have a server with such address.
+* The tenant has a couple of metric types: `status.code.type` and `status.duration.type`. We want to describe the server: `status.code.type` can show us what response code do we have when sending a request to it and `status.duration.type` will show us how much time did it took to receive it.
+* The environment we are working in has metrics of described metric types. In other words we are saying that yes, the server we are trying to describe has metrics for status code and status duration.
+* The metrics of the environment have metric data associated with them. For example, our server gave us `404` error code at `Thu, 28 May 2015 13:14:34 +0300`.
 
 # Application Structure
 
