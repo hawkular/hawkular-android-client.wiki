@@ -36,7 +36,7 @@ Combining examples from the table above we can compose a full picture.
 
 # Application Structure
 
-The initial proposal from the March 2014 has these concepts based on the Hawkular version from that time built from the master branch.
+The initial proposal from the March 2015 has these concepts based on the Hawkular version from that time built from the master branch.
 
 There are three base Hawkular areas. They can be set as a basis for applicationâ€™s sections.
 
@@ -53,6 +53,6 @@ There are three base Hawkular areas. They can be set as a basis for applicationâ
 
 Application sections description above suggests using charts and tables for displaying metrics and statistics. It would be useful to have an ability to receive push notifications for triggered alerts. Of course application should be consistent with the platform and, at the same time, with a Hawkular and JBoss branding.
 
-The current Hawkular version from the May 2014 has differences based on the version from the master branch. It basically defines application servers at the UI and provides its alerts.
+The current Hawkular version from the May 2015 has differences based on the version from the master branch. It basically defines application servers at the UI and provides its alerts.
 
 [The RHQ Android application](https://play.google.com/store/apps/details?id=org.rhq.pocket) basically have the same sections as the initial proposal: metrics, resources and alerts.
