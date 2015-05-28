@@ -4,7 +4,7 @@ These assumptions are based on a REST API documentation from the Hawkular websit
 
 This is a diagram of components and their interactions.
 
-![Components](https://cloud.githubusercontent.com/assets/200401/7807157/acda5e6c-0391-11e5-981d-c9f7a86a7889.png)
+![Components](https://cloud.githubusercontent.com/assets/200401/7857273/cba83312-0537-11e5-80a9-65682e810c42.png)
 
 ## Alerts
 
