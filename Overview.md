@@ -16,7 +16,7 @@ Alerts are self-explanatory — they are just produced events for cases when tri
 
 Term | Description | Characteristics | Example
 ---- | ----------- | --------------- | -------
-Tenant | Some sort of “an area” or “a host” | UUID | `f9a7a378-16e4-4e0e-9bb0-1791d94e1508`
+Tenant | A logical group of users that belong together | UUID | `f9a7a378-16e4-4e0e-9bb0-1791d94e1508`
 Environment | State of a tenant | Name | `test`, `integration`, `production`
 Resource type | Template of a characteristic | Name | `URL`
 Resource | Instance of a characteristic | Value | `http://hawkular.org` for `URL`
