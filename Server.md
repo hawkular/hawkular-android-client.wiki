@@ -1,0 +1,23 @@
+The Hawkular server is required to run the application.
+
+At this point the application is associated with available releases, not `master` branch of `hawkular/hawkular`. You can see the relevant information at the authorization screen of the application. At the moment it is version `1.0.0 Alpha 1`.
+
+You can use the following script to bootstrap the server. The server will be available in your network. It is highly recommended to visit `localhost:8080` to register the user and add some resources, i. e. URLs, as well as configure alerts, just to have something to browse. The application will require address, port and credentials of the server.
+
+```sh
+HAWKULAR_VERSION="1.0.0.Alpha1"
+
+HAWKULAR_URL="http://download.jboss.org/hawkular/hawkular"
+HAWKULAR_DIRECTORY="hawkular"
+HAWKULAR_FILE="hawkular.tar.gz"
+
+
+mkdir "${HAWKULAR_DIRECTORY}"
+cd "${HAWKULAR_DIRECTORY}"
+
+curl "${HAWKULAR_URL}/${HAWKULAR_VERSION}/hawkular-dist-${HAWKULAR_VERSION}.tar.gz" --output "${HAWKULAR_FILE}"
+tar --extract --gzip --file "${HAWKULAR_FILE}"
+
+cd wildfly-8.2.0.Final
+sh bin/standalone.sh -b 0.0.0.0
+```
