@@ -1,11 +1,11 @@
 The Hawkular server is required to run the application.
 
-At this point the application is associated with [available releases](http://www.hawkular.org/downloads.html), not `master` branch of `hawkular/hawkular`. You can see the relevant information at the authorization screen of the application. At the moment it is version `1.0.0 Alpha 2`.
+At this point the application is associated with [available releases](http://www.hawkular.org/downloads.html), not `master` branch of `hawkular/hawkular`. You can see the relevant information at the authorization screen of the application. At the moment it is version `1.0.0 Alpha 3`.
 
 You can use the following script to bootstrap the server. The server will be available in your network. It is highly recommended to visit `localhost:8080` to register the user and add some resources, i. e. URLs, as well as configure alerts, just to have something to browse. The application will require address, port and credentials of the server.
 
 ```sh
-HAWKULAR_VERSION="1.0.0.Alpha2"
+HAWKULAR_VERSION="1.0.0.Alpha3"
 
 HAWKULAR_URL="http://download.jboss.org/hawkular/hawkular"
 HAWKULAR_DIRECTORY="hawkular"
