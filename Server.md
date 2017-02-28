@@ -20,7 +20,7 @@ details about using those images.
 ## Local
 
 ```sh
-HAWKULAR_VERSION="0.0.9.Final"
+HAWKULAR_VERSION="0.32.0.Final"
 
 HAWKULAR_URL="https://github.com/hawkular/hawkular-services/releases/download"
 HAWKULAR_DIRECTORY="hawkular"
@@ -60,4 +60,6 @@ start_rpc: true
 
 Using `ccm` you can use this to update the config: `ccm updateconf 'start_rpc: true'`.
 Another option is via `nodetool enablethrift`.
+
+Further details for setup with `Service 0.32.0.Final` is available at [hawkular blog](http://www.hawkular.org/blog/2017/02/15/hawkular-services-0.32-released.html).
 
