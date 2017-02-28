@@ -61,5 +61,7 @@ start_rpc: true
 Using `ccm` you can use this to update the config: `ccm updateconf 'start_rpc: true'`.
 Another option is via `nodetool enablethrift`.
 
-Further details for setup with `Service 0.32.0.Final` is available at [hawkular blog](http://www.hawkular.org/blog/2017/02/15/hawkular-services-0.32-released.html).
+----
+
+Complete detail for setup with `Service 0.32.0.Final` is available at [hawkular blog](http://www.hawkular.org/blog/2017/02/15/hawkular-services-0.32-released.html).
 
