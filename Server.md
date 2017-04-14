@@ -20,7 +20,7 @@ details about using those images.
 ## Local
 
 ```sh
-HAWKULAR_VERSION="0.32.0.Final"
+HAWKULAR_VERSION="0.35.0.Final"
 
 HAWKULAR_URL="https://github.com/hawkular/hawkular-services/releases/download"
 HAWKULAR_DIRECTORY="hawkular"
