@@ -1,5 +1,5 @@
 The Hawkular server is required to run the application.
-At this point the application is associated with [available releases](https://github.com/hawkular/hawkular-services/releases). At the moment it is version `Service 0.32.0.Final`.
+At this point the application is associated with [available releases](https://github.com/hawkular/hawkular-services/releases). At the moment it is version `Service 0.35.0.Final`.
 The application will require address, port and credentials of the server.
 The server should either be available inside your network or its IP should be reachable from your android device.
 
