@@ -1,5 +1,5 @@
 The Hawkular server is required to run the application.
-At this point the application is associated with [available releases](https://github.com/hawkular/hawkular-services/releases). At the moment it is version `Service 0.35.0.Final`.
+At this point the application is associated with [available releases](https://github.com/hawkular/hawkular-services/releases). At the moment it is version `Service 0.37.0.Final`.
 The application will require address, port and credentials of the server.
 The server should either be available inside your network or its IP should be reachable from your android device.
 
@@ -20,7 +20,7 @@ details about using those images.
 ## Local
 
 ```sh
-HAWKULAR_VERSION="0.35.0.Final"
+HAWKULAR_VERSION="0.37.0.Final"
 
 HAWKULAR_URL="https://github.com/hawkular/hawkular-services/releases/download"
 HAWKULAR_DIRECTORY="hawkular"
@@ -63,5 +63,4 @@ Another option is via `nodetool enablethrift`.
 
 ----
 
-Complete detail for setup with `Service 0.32.0.Final` is available at [hawkular blog](http://www.hawkular.org/blog/2017/02/15/hawkular-services-0.32-released.html).
-
+Complete detail for setup with `Service 0.37.0.Final` is available at [hawkular blog](http://www.hawkular.org/blog/2017/05/03/hawkular-services-0.37-released.html).
